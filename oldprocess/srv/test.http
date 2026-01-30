@@ -1,0 +1,26 @@
+
+###GET Employees
+
+GET http://localhost:4004/odata/v4/service/demo/Employees 
+### GET Departments
+GET http://localhost:4004/odata/v4/service/demo/Departments
+
+### GET Departments Expand  Employees
+GET http://localhost:4004/odata/v4/service/demo/Departments?$expand=employees
+
+# ###GET Employees information in the v2 format 
+# GET http://localhost:4004/v2/service/demo/Employees
+
+# GET http://localhost:4004/v2/odata/v4/service/demo/Employees
+
+
+# GET http://localhost:4004/v2/odata/v4/service/demo/$metadata
+
+### POST 
+POST http://localhost:4004/odata/v4/service/demo/Departments
+Content-Type: application/json
+
+
+{
+    "name":"monday"
+}
